@@ -1,7 +1,11 @@
-[[Home]]
+[[Documentation ]]
 
-[[Data Architecture]]
+[[Overview]]
 
-[[DAX Measures & Logic]]
+[[Quick Starts]]
 
-[[User Guide]]
+[[DAX Measures]]
+
+[[Concepts]]
+
+[[Resources]]
