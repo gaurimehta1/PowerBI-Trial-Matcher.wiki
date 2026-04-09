@@ -1,1 +1,3 @@
-Welcome to the Power BI Project Documentation
+_**_### ### Patient Pathway Dashboard Documentation_**_
+
+This dashboard depicts a patient's journey from admission to discharge date.
