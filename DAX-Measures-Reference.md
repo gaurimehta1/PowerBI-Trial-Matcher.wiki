@@ -1,5 +1,25 @@
-# DAX Measures Reference
+# 📈 DAX Measures Reference
+Here are the core measures:
 
-### 1. Enrollment Eligibility Rate
-```dax
-Eligibility Rate = DIVIDE([Eligible Patients], [Total Admissions], 0)
+```DAX
+Scenario Arrival = COUNTROWS(Admissions)
+
+StaffCount =
+SWITCH(TRUE(),
+    MAX(Admissions[ShiftBlock]) = "Morning", 50,
+    MAX(Admissions[ShiftBlock]) = "Evening", 40,
+    MAX(Admissions[ShiftBlock]) = "Night", 30,
+    BLANK()
+)
+
+Staffing Utilization =
+DIVIDE([Scenario Arrival], [StaffCount], 0)
+
+Capacity Utilization =
+DIVIDE([Scenario Arrival], [Adjusted Beds], 0)
+
+Waiting Time Index =
+DIVIDE([Scenario Arrival], [BedCapacityFactor], 0)
+
+Risk Index =
+IF([Scenario Arrival] > [StaffCount], "Shortage", "Adequate")
