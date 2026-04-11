@@ -1,9 +1,21 @@
-# MIMIC Dataset Schema
-We have utilized the following tables from the MIMIC-III/IV dataset:
+# 📊 MIMIC Dataset Schema
+We use a schema inspired by **MIMIC-III** (an anonymized clinical dataset):
 
-| Table Name | Description | Key Fields Used |
-| :--- | :--- | :--- |
-| **PATIENTS** | Demographic info | `SUBJECT_ID`, `DOB`, `GENDER` |
-| **ADMISSIONS** | Hospital stay records | `HADM_ID`, `ADMITTIME`, `DIAGNOSIS` |
-| **LABEVENTS** | Clinical test results | `ITEMID`, `VALUE`, `FLAG` |
-| **NOTEEVENTS** | Unstructured notes | `TEXT` (Passed to Azure AI) |
+- **Admissions Table**
+  - `PatientID` (anonymized)
+  - `DayName`, `DayType`
+  - `HourOfDay`
+  - `Scenario` (Normal/Surge)
+
+- **Beds Table**
+  - `BedID`
+  - `Capacity`
+  - `AdjustedCapacity`
+
+- **Staffing Table**
+  - `ShiftBlock` (Morning, Evening, Night)
+  - `StaffCount`
+
+Derived fields include **Scenario Arrival**, **BedDays**, and **WaitingTimeIndex**.
+
+---
