@@ -1,13 +1,17 @@
-## 📖 FAQ
-**Q: What is the Patient Pathway Dashboard?**  
-A: It’s a decision‑support tool that visualizes patient arrivals, bed capacity, staffing utilization, and waiting times under normal and surge scenarios.
+# ❓ FAQ
+**Q: What is the dashboard for?**  
+A: To visualize patient flow, staffing, and capacity under different scenarios.  
 
-**Q: Who is the intended audience?**  
-A: Hospital administrators, clinical managers, and analysts who need to plan staffing and bed allocation.
-
-**Q: What data sources are used?**  
-A: Admissions data, bed capacity tables, and simulated staffing counts.
+**Q: Who uses it?**  
+A: Hospital administrators, clinical managers, analysts.  
 
 **Q: Can I adjust scenarios?**  
-A: Yes, sliders and filters allow you to model surge vs normal conditions, weekday vs weekend, and time blocks.
+A: Yes, filters and sliders allow scenario modeling.  
 
+**Q: Is patient data secure?**  
+A: Yes, all data is anonymized and follows strict privacy protocols.  
+
+**Q: Can this be integrated with real hospital systems?**  
+A: Future enhancements include integration with rosters and predictive models.
+
+---
