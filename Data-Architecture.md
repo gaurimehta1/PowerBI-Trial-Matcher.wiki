@@ -1,8 +1,13 @@
-# Technical Architecture
-The system utilizes a 3-layer data pipeline:
+# 🗂 Data Architecture
+The dashboard integrates multiple tables and measures:
 
-1. **Ingestion Layer:** Raw CSV/SQL data from the **MIMIC Database**.
-2. **AI Logic Layer:** Python-based calls (or Power Query Web.Contents) to the **Azure Trial Matcher API**.
-3. **Visualization Layer:** Power BI Desktop using a **Star Schema** data model for optimal performance.
+| Table        | Purpose                          | Key Fields |
+|--------------|----------------------------------|------------|
+| Admissions   | Patient arrivals (anonymized)    | DayName, DayType, HourOfDay, Scenario |
+| Beds         | Bed capacity & adjustments       | BedID, Capacity, AdjustedCapacity |
+| Staffing     | Simulated staff counts per shift | ShiftBlock, StaffCount |
+| Derived      | Calculated measures              | Scenario Arrival, BedDays, WaitingTimeIndex |
 
-> **Note:** We utilize the Trial Matcher NLP model to identify patients that traditional SQL queries might miss (e.g., identifying conditions mentioned only in discharge summaries).
+Relationships:  
+- Admissions → Beds → Staffing  
+- Measures connect across tables for scenario modeling.
