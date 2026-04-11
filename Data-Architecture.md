@@ -11,3 +11,5 @@ The dashboard integrates multiple tables and measures:
 Relationships:  
 - Admissions → Beds → Staffing  
 - Measures connect across tables for scenario modeling.
+
+---
