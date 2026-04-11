@@ -1,18 +1,18 @@
-# ⚡ Scenario & Surge Modeling
+# 📉 Scenario & Surge Modeling
+Scenario modeling allows simulation of patient flow under different conditions:
 
-This page allows hospital administrators to simulate how "Surge" events (like a flu season or a local emergency) impact the ability to recruit for clinical trials.
+- **Normal Scenario**  
+  Baseline patient arrivals based on historical averages.
 
-## 🧪 The "What-If" Parameter
-We have implemented a **Surge Factor Slider** (0% to 50%). Adjusting this slider triggers the following logic:
-* **Projected Admissions:** Increases the baseline MIMIC admission rate by the selected percentage.
-* **Bed Availability:** Dynamically reduces the "Available Research Beds" based on the projected occupancy.
+- **Surge Scenario**  
+  Multiplied arrivals to simulate peak demand (e.g., flu season, emergencies).
 
-## 📊 Interpreting the Results
-* **Resource Bottlenecks:** The "Bottleneck Alert" visual will turn **Red** if the projected occupancy exceeds 90%.
-* **Recruitment Impact:** A line chart compares "Current Recruitment Rate" vs. "Surge-Adjusted Recruitment Rate."
+- **BedCapacityFactor**  
+  Adjustable slider that scales available beds (e.g., 0.5 = half capacity).
 
-## 🧠 Logic & Formula
-The surge impact is calculated using the following DAX logic:
-```dax
-Adjusted Bed Occupancy = 
-[Current Occupancy] * (1 + 'Surge Parameter'[Surge Value])
+- **Staffing Simulation**  
+  Fixed baseline staff counts per shift (Morning, Evening, Night).
+
+📌 Insight: Surge scenarios typically push weekday mornings above safe staffing thresholds.
+
+---
