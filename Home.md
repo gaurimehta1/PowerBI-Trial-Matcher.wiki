@@ -1,10 +1,12 @@
-# 🏥 AI-Powered Clinical Trial Matching Dashboard
-**University of Limerick Internship Project**
+# 🏠 Home
+Welcome to the **Patient Pathway Dashboard** project!  
+This repository documents how patient arrivals, staffing, and bed capacity interact under normal and surge scenarios.
 
-Welcome to the official documentation for the Clinical Trial Matching System. This project bridges the gap between raw clinical data and actionable research insights.
-
-### 🌟 Project Vision
-By integrating the **MIMIC dataset** with **Azure AI Health Insights**, we have created a decision-support tool that automates the screening process for clinical trials, significantly reducing manual workload for hospital staff.
+✨ **Key Highlights**
+- Interactive scenario modeling
+- Staffing vs demand alignment
+- Bed capacity utilization
+- Waiting time risk indicators
 
 ### 🔗 Quick Links
 * [User Guide](User-Guide)
