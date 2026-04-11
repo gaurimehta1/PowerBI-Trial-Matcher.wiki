@@ -13,5 +13,4 @@
 * [[Azure AI Integration]]
 
 ### 🚀 Presentation
-* [[Demo Script]]
 * [[Future Enhancements]]
