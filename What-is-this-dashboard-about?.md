@@ -7,3 +7,5 @@ The Patient Pathway Dashboard is designed to:
 
 It combines **scenario modeling, staffing simulation, and operational KPIs** into one interactive view.
 
+---
+
