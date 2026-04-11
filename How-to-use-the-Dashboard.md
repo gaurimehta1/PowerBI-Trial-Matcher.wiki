@@ -5,4 +5,5 @@
 4. **Check Staffing:** Compare arrivals vs staff counts by shift block.
 5. **Monitor Risk:** Use gauges for staffing utilization and capacity utilization.
 6. **Drill Down:** Use tables to see weekday vs weekend demand and time block totals.
+---
 
