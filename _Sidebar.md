@@ -13,7 +13,6 @@
 ### 📖 User Resources
 * [[User Guide]]
 * [[Scenario & Surge Modeling]]
-* [[Azure AI Integration]]
 * [[Data, Privacy and Security]]
 * [[FAQ]]
 * [[Patient Info]]
