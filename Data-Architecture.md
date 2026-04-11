@@ -1,12 +1,8 @@
-# Data Architecture & Integration
-This project integrates the **MIMIC-III/IV Dataset** with **Azure AI Health Insights**.
+# Technical Architecture
+The system utilizes a 3-layer data pipeline:
 
-## Data Flow
-1. **Source:** Patient EHR data from the MIMIC dataset.
-2. **AI Layer:** Data is processed via the [Azure Trial Matcher API](https://learn.microsoft.com/en-us/azure/ai-services/health-insights/trial-matcher/overview).
-3. **Visualization:** The output is ingested into Power BI via Power Query.
+1. **Ingestion Layer:** Raw CSV/SQL data from the **MIMIC Database**.
+2. **AI Logic Layer:** Python-based calls (or Power Query Web.Contents) to the **Azure Trial Matcher API**.
+3. **Visualization Layer:** Power BI Desktop using a **Star Schema** data model for optimal performance.
 
-## Azure Configuration
-* **Service:** Azure Health Insights
-* **Model:** Trial Matcher
-* **Input:** JSON formatted patient clinical info.
+> **Note:** We utilize the Trial Matcher NLP model to identify patients that traditional SQL queries might miss (e.g., identifying conditions mentioned only in discharge summaries).
