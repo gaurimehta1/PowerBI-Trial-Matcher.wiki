@@ -1,15 +1,9 @@
-# Patient Pathway Dashboard Documentation
+## 🏥 About Patient Pathway Dashboard
+The Patient Pathway Dashboard is designed to:
+- Track patient arrivals by hour, day, and scenario.
+- Compare demand against available beds and staff.
+- Highlight bottleneck hours and shifts.
+- Provide actionable insights for rostering and capacity planning.
 
-## 📖 FAQ
-**Q: What is the Patient Pathway Dashboard?**  
-A: It’s a decision‑support tool that visualizes patient arrivals, bed capacity, staffing utilization, and waiting times under normal and surge scenarios.
-
-**Q: Who is the intended audience?**  
-A: Hospital administrators, clinical managers, and analysts who need to plan staffing and bed allocation.
-
-**Q: What data sources are used?**  
-A: Admissions data, bed capacity tables, and simulated staffing counts.
-
-**Q: Can I adjust scenarios?**  
-A: Yes, sliders and filters allow you to model surge vs normal conditions, weekday vs weekend, and time blocks.
+It combines **scenario modeling, staffing simulation, and operational KPIs** into one interactive view.
 
