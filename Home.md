@@ -12,3 +12,4 @@ This repository documents how patient arrivals, staffing, and bed capacity inter
 * [User Guide](User-Guide)
 * [Technical Architecture](Data-Architecture)
 * [DAX Measures](DAX-Measures-Reference)
+---
